@@ -1,0 +1,27 @@
+{
+  "_about": "Every threshold lives here, not in code. Edit this file to tune the checks.",
+  "platform_plan": {
+    "enabled": true,
+    "primary": "platform_a",
+    "until": "2026-12-31",
+    "crosspost_min_views": 800,
+    "_note": "Until the date, any platform other than 'primary' is blocked unless the clip is a cross-post of a primary-platform clip (crosspost_of) that reached crosspost_min_views (primary_views)."
+  },
+  "duplicates": {
+    "enabled": true,
+    "ignore_statuses": ["failed", "cancelled", "deleted"]
+  },
+  "crop_leak": {
+    "enabled": true,
+    "edge_px": 40,
+    "sample_fps": 2,
+    "border_colors": [{"name": "cyan frame", "rgb": [30, 200, 216], "tolerance": 60}],
+    "border_fraction_fail": 0.25,
+    "solid_bar_fraction_fail": 0.70,
+    "solid_bar_std_max": 22.0,
+    "bar_slice_px": 8,
+    "promo_ocr_terms": ["USE CODE", "#AD", "SPONSORED"]
+  },
+  "face_reaction": {"enabled": true, "payoff_pad_s": 2.0, "motion_multiplier": 2.0, "noise_floor": 0.8, "fps": 10},
+  "captions": {"enabled": true, "min_word_confidence": 0.5, "orphan_max_s": 0.5}
+}
